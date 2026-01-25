@@ -1,36 +1,36 @@
-# Моє портфоліо веб-проєктів
+# My web project portfolio
 
-Тут зібрані мої роботи з веб-розробки.  
-Технології: **HTML, CSS, JavaScript**.
+Here are my web development works.
+Technologies: **HTML, CSS, JavaScript**.
 
-## Проєкти
+## Projects
 
-### 1️⃣ Лендінг-портфоліо
-🔗 [Відкрити сайт](https://myjopfreelance.github.io/MyLanding/)  
+### 1️⃣ Landing portfolio
+🔗 [Open site](https://myjopfreelance.github.io/MyLanding/)
 
-Односторінковий адаптивний сайт з секціями: Hero, Про мене, Проєкти та Контакти.  
-Показує навички верстки та базового JavaScript (кнопка “Написати мені”).
+A single-page responsive site with sections: Hero, About me, Projects and Contacts.
+Shows layout skills and basic JavaScript (button “Write to me”).
 
 ---
 
-### 2️⃣ Калькулятор продукту
-🔗 [Відкрити сайт](https://myjopfreelance.github.io/Project2/)  
+### 2️⃣ Product calculator
+🔗 [Open site](https://myjopfreelance.github.io/Project2/)
 
-Інтерактивний веб-додаток для розрахунку ціни продукту.  
-Вводиш кількість та ціну → отримуєш суму.  
-Показує навички роботи з JavaScript та DOM.
+An interactive web application for calculating the price of a product.
+Enter the quantity and price → get the amount.
+Shows skills in working with JavaScript and DOM.
 
 ---
 
 ### 3️⃣ Mood Selector
-🔗 [Відкрити сайт](https://myjopfreelance.github.io/MoodSelector/)  
+🔗 [Open site](https://myjopfreelance.github.io/MoodSelector/)
 
-Інтерактивна сторінка для вибору настрою.  
-При натисканні на кнопку змінюється ілюстрація, фон та текст.  
-Показує навички роботи з анімацією, CSS та JavaScript.
+Interactive page for selecting a mood.
+When you click on the button, the illustration, background and text change.
+Shows skills in working with animation, CSS and JavaScript.
 
 ---
 
-## 💼 Про мене
-Я веб-розробник-початківець, створюю адаптивні сайти та інтерактивні веб-додатки.  
-Ціль портфоліо — продемонструвати клієнтам на Fiverr та UpWork мої навички та стиль роботи.
+## 💼 About me
+I am a beginner web developer, creating responsive websites and interactive web applications.
+The goal of the portfolio is to demonstrate my skills and work style to clients on Fiverr and UpWork.
